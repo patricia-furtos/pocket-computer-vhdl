@@ -1,0 +1,14 @@
+# Vivado generated files to IGNORE
+*.jou
+*.log
+*.str
+*.dmp
+.Xil/
+.cache/
+*.runs/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.cache/
+*.ioplanning/
+*.hw_handoff/
